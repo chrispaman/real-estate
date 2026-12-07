@@ -147,9 +147,9 @@ export function PropertyFilters({
                         onClick={() => updateFilter("type", type)}
                         className={cn(
                           "flex-1 px-4 py-3 rounded-lg font-medium text-body-sm transition-all duration-200",
-                          "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brown",
+                          "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange",
                           filters.type === type
-                            ? "bg-brand-navy text-brand-white"
+                            ? "bg-brand-dark text-brand-white"
                             : "bg-brand-border text-foreground hover:bg-brand-border/50"
                         )}
                         role="radio"
@@ -174,9 +174,9 @@ export function PropertyFilters({
                         }
                         className={cn(
                           "px-4 py-2 rounded-lg text-body-sm font-medium transition-all duration-200",
-                          "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brown",
+                          "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange",
                           filters.propertyType.includes(pt.value)
-                            ? "bg-brand-navy text-brand-white"
+                            ? "bg-brand-dark text-brand-white"
                             : "bg-brand-border text-foreground hover:bg-brand-border/50"
                         )}
                         role="checkbox"
@@ -285,9 +285,9 @@ export function PropertyFilters({
                         }
                         className={cn(
                           "px-3 py-1.5 rounded-full text-body-sm font-medium transition-all duration-200",
-                          "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brown",
+                          "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange",
                           filters.features.includes(feature)
-                            ? "bg-brand-navy text-brand-white"
+                            ? "bg-brand-dark text-brand-white"
                             : "bg-brand-border text-foreground hover:bg-brand-border/50"
                         )}
                         role="checkbox"
@@ -328,9 +328,9 @@ export function PropertyFilters({
                   onClick={() => updateFilter("type", filters.type === type ? "all" : type)}
                   className={cn(
                     "px-4 py-2 rounded-lg text-body-sm font-medium transition-all duration-200",
-                    "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brown",
+                    "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange",
                     filters.type === type
-                      ? "bg-brand-navy text-brand-white"
+                      ? "bg-brand-dark text-brand-white"
                       : "bg-brand-border text-foreground hover:bg-brand-border/50"
                   )}
                 >
@@ -414,7 +414,7 @@ export function PropertyFilters({
                         className={cn(
                           "px-4 py-2 rounded-lg text-body-sm font-medium transition-all duration-200",
                           filters.propertyType.includes(pt.value)
-                            ? "bg-brand-navy text-brand-white"
+                            ? "bg-brand-dark text-brand-white"
                             : "bg-brand-border text-foreground hover:bg-brand-border/50"
                         )}
                       >
@@ -473,7 +473,7 @@ export function PropertyFilters({
                         className={cn(
                           "px-3 py-1.5 rounded-full text-body-sm font-medium transition-all duration-200",
                           filters.features.includes(feature)
-                            ? "bg-brand-navy text-brand-white"
+                            ? "bg-brand-dark text-brand-white"
                             : "bg-brand-border text-foreground hover:bg-brand-border/50"
                         )}
                       >

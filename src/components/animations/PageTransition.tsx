@@ -80,7 +80,7 @@ export function PageTransitionOverlay() {
         initial="initial"
         animate="enter"
         exit="exit"
-        className="fixed inset-0 bg-brand-navy z-[9999] pointer-events-none"
+        className="fixed inset-0 bg-brand-dark z-[9999] pointer-events-none"
         style={{ transformOrigin: "top" }}
         aria-hidden="true"
       />
@@ -106,7 +106,7 @@ export function MorphingOverlay({ isVisible, onComplete }: { isVisible: boolean;
 
   return (
     <motion.div
-      className="fixed inset-0 bg-brand-navy z-[9999] pointer-events-none"
+      className="fixed inset-0 bg-brand-dark z-[9999] pointer-events-none"
       initial={{ scaleY: 0, originY: 0 }}
       animate={{ scaleY: isVisible ? 1 : 0, originY: isVisible ? 0 : 1 }}
       transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] as const }}

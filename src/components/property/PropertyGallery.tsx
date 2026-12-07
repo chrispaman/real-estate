@@ -87,8 +87,8 @@ export function PropertyGallery({ images, alt, className = "" }: PropertyGallery
                 className={cn(
                   "absolute left-4 top-1/2 -translate-y-1/2 z-10",
                   "glass-strong p-3 rounded-full",
-                  "hover:bg-brand-brown/10 transition-all duration-300",
-                  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brown",
+                  "hover:bg-brand-orange/10 transition-all duration-300",
+                  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange",
                   "hidden md:flex"
                 )}
                 aria-label="Previous image"
@@ -101,8 +101,8 @@ export function PropertyGallery({ images, alt, className = "" }: PropertyGallery
                 className={cn(
                   "absolute right-4 top-1/2 -translate-y-1/2 z-10",
                   "glass-strong p-3 rounded-full",
-                  "hover:bg-brand-brown/10 transition-all duration-300",
-                  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brown",
+                  "hover:bg-brand-orange/10 transition-all duration-300",
+                  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange",
                   "hidden md:flex"
                 )}
                 aria-label="Next image"
@@ -114,7 +114,7 @@ export function PropertyGallery({ images, alt, className = "" }: PropertyGallery
 
           <button
             onClick={() => openLightbox(currentIndex)}
-            className="absolute bottom-4 right-4 z-10 glass-strong p-3 rounded-full hover:bg-brand-brown/10 transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brown"
+            className="absolute bottom-4 right-4 z-10 glass-strong p-3 rounded-full hover:bg-brand-orange/10 transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange"
             aria-label="Open fullscreen gallery"
           >
             <Expand className="w-5 h-5 text-foreground" aria-hidden="true" />
@@ -129,10 +129,10 @@ export function PropertyGallery({ images, alt, className = "" }: PropertyGallery
                 onClick={() => goToSlide(index)}
                 className={cn(
                   "relative flex-shrink-0 w-20 h-20 md:w-24 md:h-24 rounded-lg overflow-hidden border-2 transition-all duration-300",
-                  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brown focus-visible:ring-offset-2",
+                  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2",
                   index === currentIndex
-                    ? "border-brand-brown"
-                    : "border-transparent hover:border-brand-brown/50"
+                    ? "border-brand-orange"
+                    : "border-transparent hover:border-brand-orange/50"
                 )}
                 role="listitem"
                 aria-label={`View image ${index + 1} of ${images.length}`}
@@ -148,7 +148,7 @@ export function PropertyGallery({ images, alt, className = "" }: PropertyGallery
                   blurDataURL="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAABAAEDASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAAn/xAAUEAEAAAAAAAAAAAAAAAAAAAAA/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAX/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwA/AB//2Q=="
                 />
                 {index === currentIndex && (
-                  <div className="absolute inset-0 bg-brand-navy/30 flex items-center justify-center">
+                  <div className="absolute inset-0 bg-brand-dark/30 flex items-center justify-center">
                     <ZoomIn className="w-6 h-6 text-brand-white" aria-hidden="true" />
                   </div>
                 )}
@@ -164,7 +164,7 @@ export function PropertyGallery({ images, alt, className = "" }: PropertyGallery
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-[10000] bg-brand-navy"
+            className="fixed inset-0 z-[10000] bg-brand-dark"
             onClick={closeLightbox}
             role="dialog"
             aria-modal="true"
@@ -172,7 +172,7 @@ export function PropertyGallery({ images, alt, className = "" }: PropertyGallery
           >
             <button
               onClick={(e) => { e.stopPropagation(); closeLightbox(); }}
-              className="absolute top-6 right-6 z-10 glass-strong p-3 rounded-full hover:bg-brand-brown/10 transition-all"
+              className="absolute top-6 right-6 z-10 glass-strong p-3 rounded-full hover:bg-brand-orange/10 transition-all"
               aria-label="Close gallery"
             >
               <X className="w-6 h-6 text-brand-white" />
@@ -180,7 +180,7 @@ export function PropertyGallery({ images, alt, className = "" }: PropertyGallery
 
             <button
               onClick={(e) => { e.stopPropagation(); setLightboxIndex((prev) => (prev <= 0 ? images.length - 1 : prev - 1)); }}
-              className="absolute left-6 top-1/2 -translate-y-1/2 z-10 glass-strong p-4 rounded-full hover:bg-brand-brown/10 transition-all hidden md:flex"
+              className="absolute left-6 top-1/2 -translate-y-1/2 z-10 glass-strong p-4 rounded-full hover:bg-brand-orange/10 transition-all hidden md:flex"
               aria-label="Previous image"
             >
               <ChevronLeft className="w-8 h-8 text-brand-white" />
@@ -188,7 +188,7 @@ export function PropertyGallery({ images, alt, className = "" }: PropertyGallery
 
             <button
               onClick={(e) => { e.stopPropagation(); setLightboxIndex((prev) => (prev >= images.length - 1 ? 0 : prev + 1)); }}
-              className="absolute right-6 top-1/2 -translate-y-1/2 z-10 glass-strong p-4 rounded-full hover:bg-brand-brown/10 transition-all hidden md:flex"
+              className="absolute right-6 top-1/2 -translate-y-1/2 z-10 glass-strong p-4 rounded-full hover:bg-brand-orange/10 transition-all hidden md:flex"
               aria-label="Next image"
             >
               <ChevronRight className="w-8 h-8 text-brand-white" />
@@ -223,8 +223,8 @@ export function PropertyGallery({ images, alt, className = "" }: PropertyGallery
                   className={cn(
                     "relative w-16 h-16 rounded-lg overflow-hidden border-2 transition-all",
                     index === lightboxIndex
-                      ? "border-brand-brown"
-                      : "border-transparent hover:border-brand-brown/50 opacity-60 hover:opacity-100"
+                      ? "border-brand-orange"
+                      : "border-transparent hover:border-brand-orange/50 opacity-60 hover:opacity-100"
                   )}
                   role="tab"
                   aria-selected={index === lightboxIndex}

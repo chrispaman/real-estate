@@ -180,7 +180,7 @@ export default function ContactPage() {
             priority
             sizes="100vw"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-brand-navy/80 via-brand-navy/60 to-brand-navy/90" />
+          <div className="absolute inset-0 bg-gradient-to-b from-brand-dark/80 via-brand-dark/60 to-brand-dark/90" />
           <div className="absolute inset-0 bg-[url('/images/noise.png')] opacity-[0.04]" />
         </div>
         <div className="container-custom section-padding relative z-10 pt-32 pb-20">
@@ -190,11 +190,11 @@ export default function ContactPage() {
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
             className="text-center max-w-3xl mx-auto"
           >
-            <span className="inline-block px-4 py-1.5 rounded-full bg-brand-brown/20 text-brand-brown text-caption font-semibold uppercase tracking-wider mb-4">
+            <span className="inline-block px-4 py-1.5 rounded-full bg-brand-orange/20 text-brand-orange text-caption font-semibold uppercase tracking-wider mb-4">
               Get In Touch
             </span>
             <h1 id="contact-hero-title" className="text-display-sm md:text-display-md lg:text-display-lg font-bold text-brand-white mb-6">
-              Start a<br /><span className="text-brand-brown">Conversation</span>
+              Start a<br /><span className="text-brand-orange">Conversation</span>
             </h1>
             <p className="text-body-lg text-brand-white/70 max-w-2xl mx-auto leading-relaxed">
               Whether you're looking to buy, sell, or simply explore the possibilities,
@@ -346,7 +346,7 @@ export default function ContactPage() {
                         name="newsletter"
                         checked={formData.newsletter}
                         onChange={handleInputChange}
-                        className="mt-1 w-4 h-4 rounded border-brand-border text-brand-brown focus:ring-brand-brown focus:ring-2"
+                        className="mt-1 w-4 h-4 rounded border-brand-border text-brand-orange focus:ring-brand-orange focus:ring-2"
                       />
                       <label htmlFor="newsletter" className="text-body-sm text-muted-foreground cursor-pointer">
                         Subscribe to our newsletter for exclusive listings and market insights
@@ -406,12 +406,12 @@ export default function ContactPage() {
                         animate={{ opacity: 1, x: 0 }}
                         transition={{ duration: 0.5, delay: 0.4 + index * 0.1 }}
                       >
-                        <div className="w-12 h-12 rounded-xl bg-brand-brown/10 flex items-center justify-center text-brand-brown group-hover:bg-brand-brown group-hover:text-brand-white transition-all duration-300 flex-shrink-0">
+                        <div className="w-12 h-12 rounded-xl bg-brand-orange/10 flex items-center justify-center text-brand-orange group-hover:bg-brand-orange group-hover:text-brand-white transition-all duration-300 flex-shrink-0">
                           <item.icon className="w-6 h-6" aria-hidden="true" />
                         </div>
                         <div>
                           <p className="text-caption text-muted-foreground uppercase tracking-wider">{item.label}</p>
-                          <p className="text-body font-medium text-foreground group-hover:text-brand-brown transition-colors">{item.value}</p>
+                          <p className="text-body font-medium text-foreground group-hover:text-brand-orange transition-colors">{item.value}</p>
                         </div>
                       </motion.a>
                     ))}
@@ -425,7 +425,7 @@ export default function ContactPage() {
                     {offices.map((office, index) => (
                       <motion.article
                         key={office.city}
-                        className="group relative overflow-hidden rounded-2xl glass-strong border border-brand-border hover:border-brand-brown/50 hover:shadow-elevation-2 transition-all duration-500"
+                        className="group relative overflow-hidden rounded-2xl glass-strong border border-brand-border hover:border-brand-orange/50 hover:shadow-elevation-2 transition-all duration-500"
                         role="listitem"
                         initial={{ opacity: 0, y: 30 }}
                         whileInView={{ opacity: 1, y: 0 }}
@@ -439,9 +439,9 @@ export default function ContactPage() {
                             fill
                             className="object-cover group-hover:scale-105 transition-transform duration-500"
                           />
-                          <div className="absolute inset-0 bg-gradient-to-t from-brand-navy/80 via-transparent to-transparent" />
+                          <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/80 via-transparent to-transparent" />
                           <div className="absolute bottom-4 left-4 right-4 text-brand-white">
-                            <span className="text-caption font-semibold uppercase tracking-wider text-brand-brown bg-brand-white/90 px-3 py-1 rounded-full inline-block">
+                            <span className="text-caption font-semibold uppercase tracking-wider text-brand-orange bg-brand-white/90 px-3 py-1 rounded-full inline-block">
                               {office.region}
                             </span>
                           </div>
@@ -450,12 +450,12 @@ export default function ContactPage() {
                           <h4 className="text-heading-md font-bold text-foreground mb-2">{office.city}</h4>
                           <p className="text-body-sm text-muted-foreground mb-3">{office.address}</p>
                           <div className="space-y-2 text-body-sm">
-                            <a href={`tel:${office.phone}`} className="flex items-center gap-2 text-foreground hover:text-brand-brown transition-colors group">
-                              <Phone className="w-4 h-4 group-hover:text-brand-brown transition-colors" aria-hidden="true" />
+                            <a href={`tel:${office.phone}`} className="flex items-center gap-2 text-foreground hover:text-brand-orange transition-colors group">
+                              <Phone className="w-4 h-4 group-hover:text-brand-orange transition-colors" aria-hidden="true" />
                               <span>{office.phone}</span>
                             </a>
-                            <a href={`mailto:${office.email}`} className="flex items-center gap-2 text-foreground hover:text-brand-brown transition-colors group">
-                              <Mail className="w-4 h-4 group-hover:text-brand-brown transition-colors" aria-hidden="true" />
+                            <a href={`mailto:${office.email}`} className="flex items-center gap-2 text-foreground hover:text-brand-orange transition-colors group">
+                              <Mail className="w-4 h-4 group-hover:text-brand-orange transition-colors" aria-hidden="true" />
                               <span>{office.email}</span>
                             </a>
                           </div>
@@ -478,12 +478,12 @@ export default function ContactPage() {
                       <motion.a
                         key={link.label}
                         href={link.href}
-                        className="flex flex-col items-center gap-3 p-5 rounded-xl glass-strong border border-brand-border hover:border-brand-brown/50 hover:bg-brand-brown/5 transition-all duration-300 group"
+                        className="flex flex-col items-center gap-3 p-5 rounded-xl glass-strong border border-brand-border hover:border-brand-orange/50 hover:bg-brand-orange/5 transition-all duration-300 group"
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.5, delay: 0.8 + index * 0.08 }}
                       >
-                        <div className="w-12 h-12 rounded-xl bg-brand-brown/10 flex items-center justify-center text-brand-brown group-hover:bg-brand-brown group-hover:text-brand-white transition-all duration-300">
+                        <div className="w-12 h-12 rounded-xl bg-brand-orange/10 flex items-center justify-center text-brand-orange group-hover:bg-brand-orange group-hover:text-brand-white transition-all duration-300">
                           <link.icon className="w-6 h-6" aria-hidden="true" />
                         </div>
                         <span className="text-body-sm font-medium text-foreground text-center">{link.label}</span>
@@ -498,7 +498,7 @@ export default function ContactPage() {
       </section>
 
       {/* FAQ Section */}
-      <section className="py-20 md:py-28 lg:py-32 relative bg-brand-navy" aria-labelledby="faq-title">
+      <section className="py-20 md:py-28 lg:py-32 relative bg-brand-dark" aria-labelledby="faq-title">
         <div className="absolute inset-0 bg-[url('/images/noise.png')] opacity-[0.04]" aria-hidden="true" />
         <div className="container-custom section-padding relative">
           <SectionHeading
@@ -536,7 +536,7 @@ export default function ContactPage() {
             ].map((faq, index) => (
               <motion.div
                 key={index}
-                className="glass-strong rounded-2xl p-6 border border-brand-border/50 hover:border-brand-brown/30 transition-colors"
+                className="glass-strong rounded-2xl p-6 border border-brand-border/50 hover:border-brand-orange/30 transition-colors"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-50px" }}

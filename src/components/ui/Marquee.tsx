@@ -42,7 +42,7 @@ export function Marquee({
     <div
       className={cn(
         "overflow-hidden w-full",
-        "bg-brand-navy py-6",
+        "bg-brand-dark py-6",
         className
       )}
       aria-hidden="true"
@@ -73,7 +73,7 @@ interface MarqueeItemProps {
 export function MarqueeItem({ children, icon, className = "" }: MarqueeItemProps) {
   return (
     <span className={cn("flex items-center gap-3 text-body-lg font-medium text-brand-white/80", className)}>
-      {icon && <span className="text-brand-brown flex-shrink-0" aria-hidden="true">{icon}</span>}
+      {icon && <span className="text-brand-orange flex-shrink-0" aria-hidden="true">{icon}</span>}
       {children}
     </span>
   );

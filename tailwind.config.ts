@@ -11,18 +11,18 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          navy: {
-            DEFAULT: "#0A1628",
-            light: "#112240",
-            lighter: "#1A2D4A",
-            dark: "#060F1C",
+          dark: {
+            DEFAULT: "#1A1A1A",
+            light: "#2A2A2A",
+            lighter: "#3A3A3A",
+            dark: "#0D0D0D",
           },
-          brown: {
-            DEFAULT: "#8B6F47",
-            light: "#A68A65",
-            lighter: "#C4A885",
-            dark: "#6B5535",
-            darker: "#4D3D26",
+          orange: {
+            DEFAULT: "#FF6B35",
+            light: "#FF8C5A",
+            lighter: "#FFAD7F",
+            dark: "#E85D2D",
+            darker: "#CC4A1F",
           },
           white: "#FFFFFF",
           offWhite: "#F7F7F7",
@@ -30,7 +30,7 @@ const config: Config = {
         },
         surface: {
           DEFAULT: "rgba(255, 255, 255, 0.95)",
-          dark: "rgba(10, 22, 40, 0.95)",
+          dark: "rgba(26, 26, 26, 0.95)",
         },
       },
       fontFamily: {

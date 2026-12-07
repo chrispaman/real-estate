@@ -12,12 +12,12 @@ interface BadgeProps extends HTMLAttributes<HTMLSpanElement> {
 export const Badge = forwardRef<HTMLSpanElement, BadgeProps>(
   ({ children, variant = "default", size = "md", dot = false, className, ...props }, ref) => {
     const variants = {
-      default: "bg-brand-navy text-brand-white",
+      default: "bg-brand-dark text-brand-white",
       success: "bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-400",
       warning: "bg-amber-100 text-amber-800 dark:bg-amber-900/30 dark:text-amber-400",
       danger: "bg-red-100 text-red-800 dark:bg-red-900/30 dark:text-red-400",
       outline: "bg-transparent border border-brand-border text-foreground",
-      premium: "bg-gradient-to-r from-brand-brown to-brand-brown-light text-brand-white shadow-glare",
+      premium: "bg-gradient-to-r from-brand-orange to-brand-orange-light text-brand-white shadow-glare",
     };
 
     const sizes = {
@@ -27,7 +27,7 @@ export const Badge = forwardRef<HTMLSpanElement, BadgeProps>(
     };
 
     const dotColors = {
-      default: "bg-brand-navy",
+      default: "bg-brand-dark",
       success: "bg-green-500",
       warning: "bg-amber-500",
       danger: "bg-red-500",

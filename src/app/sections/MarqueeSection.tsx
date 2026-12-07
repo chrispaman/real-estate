@@ -15,7 +15,7 @@ export function MarqueeSection() {
 
   return (
     <section className="relative" aria-hidden="true">
-      <div className="bg-brand-navy">
+      <div className="bg-brand-dark">
         <Marquee speed={40} direction="left" repeat={6}>
           {items.map((item, index) => (
             <MarqueeItem key={index} icon={item.icon}>
@@ -25,7 +25,7 @@ export function MarqueeSection() {
         </Marquee>
       </div>
       {/* Reverse marquee for visual interest */}
-      <div className="bg-brand-navy-light/50">
+      <div className="bg-brand-dark-light/50">
         <Marquee speed={50} direction="right" repeat={6}>
           {items.map((item, index) => (
             <MarqueeItem key={`rev-${index}`} icon={item.icon}>

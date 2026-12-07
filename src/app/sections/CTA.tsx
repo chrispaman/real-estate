@@ -19,7 +19,7 @@ export function CTA() {
           priority
           sizes="100vw"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-brand-navy/95 via-brand-navy/90 to-brand-navy/95" aria-hidden="true" />
+        <div className="absolute inset-0 bg-gradient-to-r from-brand-dark/95 via-brand-dark/90 to-brand-dark/95" aria-hidden="true" />
         <div className="absolute inset-0 bg-[url('/images/noise.png')] opacity-[0.03]" aria-hidden="true" />
       </div>
 
@@ -32,11 +32,11 @@ export function CTA() {
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
           >
-            <span className="inline-block px-4 py-1.5 rounded-full bg-brand-brown/20 text-brand-brown text-caption font-semibold uppercase tracking-wider mb-6">
+            <span className="inline-block px-4 py-1.5 rounded-full bg-brand-orange/20 text-brand-orange text-caption font-semibold uppercase tracking-wider mb-6">
               Ready to Begin
             </span>
             <h2 id="cta-title" className="text-display-sm md:text-display-md lg:text-display-lg font-bold text-brand-white mb-6">
-              Your Extraordinary<br /><span className="text-brand-brown">Home Awaits</span>
+              Your Extraordinary<br /><span className="text-brand-orange">Home Awaits</span>
             </h2>
             <p className="text-body-lg text-brand-white/70 mb-8 max-w-xl leading-relaxed">
               Connect with our advisors to begin your journey. Whether buying, selling, or investing,
@@ -72,7 +72,7 @@ export function CTA() {
                   viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: 0.6 + index * 0.1 }}
                 >
-                  <div className="flex-shrink-0 w-10 h-10 rounded-xl bg-brand-white/5 flex items-center justify-center text-brand-brown">
+                  <div className="flex-shrink-0 w-10 h-10 rounded-xl bg-brand-white/5 flex items-center justify-center text-brand-orange">
                     {item.icon}
                   </div>
                   <div>
@@ -111,7 +111,7 @@ export function CTA() {
                 whileHover={{ y: -4 }}
               >
                 <p className="text-display-sm font-bold text-foreground">2,847+</p>
-                <p className="text-caption text-brand-brown uppercase tracking-wider">Properties Sold</p>
+                <p className="text-caption text-brand-orange uppercase tracking-wider">Properties Sold</p>
               </motion.div>
               <motion.div
                 className="absolute -top-6 right-6 glass-strong p-5 rounded-2xl min-w-[200px] text-right"
@@ -121,7 +121,7 @@ export function CTA() {
                 whileHover={{ y: 4 }}
               >
                 <p className="text-display-sm font-bold text-foreground">98%</p>
-                <p className="text-caption text-brand-brown uppercase tracking-wider">Client Satisfaction</p>
+                <p className="text-caption text-brand-orange uppercase tracking-wider">Client Satisfaction</p>
               </motion.div>
             </div>
           </motion.div>

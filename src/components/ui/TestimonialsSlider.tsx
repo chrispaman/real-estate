@@ -103,7 +103,7 @@ export function TestimonialsSlider({
                 className="glass-strong rounded-3xl p-8 md:p-12 relative overflow-hidden"
               >
                 {/* Decorative quote mark */}
-                <div className="absolute top-8 right-8 text-brand-brown/10 text-[120px] leading-none font-bold" aria-hidden="true">
+                <div className="absolute top-8 right-8 text-brand-orange/10 text-[120px] leading-none font-bold" aria-hidden="true">
                   "
                 </div>
 
@@ -114,7 +114,7 @@ export function TestimonialsSlider({
                       key={i}
                       className={cn(
                         "w-6 h-6",
-                        i < currentTestimonial.rating ? "fill-current text-brand-brown" : "text-brand-border"
+                        i < currentTestimonial.rating ? "fill-current text-brand-orange" : "text-brand-border"
                       )}
                       aria-hidden="true"
                     />
@@ -130,7 +130,7 @@ export function TestimonialsSlider({
 
                 {/* Author */}
                 <div className="flex items-center gap-4 relative z-10">
-                  <div className="relative w-14 h-14 md:w-16 md:h-16 rounded-full overflow-hidden ring-2 ring-brand-brown/20">
+                  <div className="relative w-14 h-14 md:w-16 md:h-16 rounded-full overflow-hidden ring-2 ring-brand-orange/20">
                     <Image
                       src={currentTestimonial.image}
                       alt=""
@@ -145,7 +145,7 @@ export function TestimonialsSlider({
                       {currentTestimonial.title}
                       {currentTestimonial.company && `, ${currentTestimonial.company}`}
                     </p>
-                    <p className="text-caption text-brand-brown/80 font-medium mt-1">
+                    <p className="text-caption text-brand-orange/80 font-medium mt-1">
                       {currentTestimonial.propertyType} • {currentTestimonial.location}
                     </p>
                   </div>
@@ -162,8 +162,8 @@ export function TestimonialsSlider({
                 disabled={isAnimating}
                 className={cn(
                   "glass-strong p-3 rounded-full",
-                  "hover:bg-brand-brown/10 transition-all duration-300",
-                  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brown",
+                  "hover:bg-brand-orange/10 transition-all duration-300",
+                  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange",
                   "disabled:opacity-50 disabled:pointer-events-none"
                 )}
                 aria-label="Previous testimonial"
@@ -180,10 +180,10 @@ export function TestimonialsSlider({
                       disabled={isAnimating}
                       className={cn(
                         "w-2.5 h-2.5 rounded-full transition-all duration-300",
-                        "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brown focus-visible:ring-offset-2 focus-visible:ring-offset-brand-navy",
+                        "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2 focus-visible:ring-offset-brand-dark",
                         index === currentIndex
-                          ? "bg-brand-brown w-8"
-                          : "bg-brand-border hover:bg-brand-brown/50"
+                          ? "bg-brand-orange w-8"
+                          : "bg-brand-border hover:bg-brand-orange/50"
                       )}
                       role="tab"
                       aria-selected={index === currentIndex}
@@ -198,8 +198,8 @@ export function TestimonialsSlider({
                 disabled={isAnimating}
                 className={cn(
                   "glass-strong p-3 rounded-full",
-                  "hover:bg-brand-brown/10 transition-all duration-300",
-                  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brown",
+                  "hover:bg-brand-orange/10 transition-all duration-300",
+                  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange",
                   "disabled:opacity-50 disabled:pointer-events-none"
                 )}
                 aria-label="Next testimonial"

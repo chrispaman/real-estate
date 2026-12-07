@@ -93,7 +93,7 @@ export function Counter({
         <span className="text-display-md font-bold text-foreground tabular-nums" aria-live="polite">
           {formattedValue}
         </span>
-        {suffix && <span className="text-display-md font-bold text-brand-brown">{suffix}</span>}
+        {suffix && <span className="text-display-md font-bold text-brand-orange">{suffix}</span>}
       </div>
       {label && (
         <motion.p
@@ -130,7 +130,7 @@ export function StatCard({ value, label, suffix = "", prefix = "", icon, classNa
     >
       {icon && (
         <motion.div
-          className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-brand-brown/10 text-brand-brown mb-4"
+          className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-brand-orange/10 text-brand-orange mb-4"
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.5, delay: delay + 0.2 }}

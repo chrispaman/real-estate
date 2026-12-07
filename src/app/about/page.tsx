@@ -67,7 +67,7 @@ export default function AboutPage() {
             priority
             sizes="100vw"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-brand-navy/80 via-brand-navy/60 to-brand-navy/90" />
+          <div className="absolute inset-0 bg-gradient-to-b from-brand-dark/80 via-brand-dark/60 to-brand-dark/90" />
           <div className="absolute inset-0 bg-[url('/images/noise.png')] opacity-[0.04]" />
         </div>
         <div className="container-custom section-padding relative z-10 pt-32 pb-20">
@@ -77,11 +77,11 @@ export default function AboutPage() {
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
             className="text-center max-w-3xl mx-auto"
           >
-            <span className="inline-block px-4 py-1.5 rounded-full bg-brand-brown/20 text-brand-brown text-caption font-semibold uppercase tracking-wider mb-4">
+            <span className="inline-block px-4 py-1.5 rounded-full bg-brand-orange/20 text-brand-orange text-caption font-semibold uppercase tracking-wider mb-4">
               Our Story
             </span>
             <h1 id="about-hero-title" className="text-display-sm md:text-display-md lg:text-display-lg font-bold text-brand-white mb-6">
-              Four Decades of<br /><span className="text-brand-brown">Defining Luxury</span>
+              Four Decades of<br /><span className="text-brand-orange">Defining Luxury</span>
             </h1>
             <p className="text-body-lg text-brand-white/70 max-w-2xl mx-auto leading-relaxed">
               From a single office in New York to a global network spanning 156 countries,
@@ -156,7 +156,7 @@ export default function AboutPage() {
       </section>
 
       {/* Core Values */}
-      <section className="py-20 md:py-28 lg:py-32 relative bg-brand-navy" aria-labelledby="values-title">
+      <section className="py-20 md:py-28 lg:py-32 relative bg-brand-dark" aria-labelledby="values-title">
         <div className="absolute inset-0 bg-[url('/images/noise.png')] opacity-[0.04]" aria-hidden="true" />
         <div className="container-custom section-padding relative">
           <SectionHeading
@@ -171,7 +171,7 @@ export default function AboutPage() {
                 key={value.title}
                 className={cn(
                   "group relative p-8 rounded-2xl glass-strong border border-brand-border/50",
-                  "hover:border-brand-brown/50 hover:shadow-elevation-2 transition-all duration-500",
+                  "hover:border-brand-orange/50 hover:shadow-elevation-2 transition-all duration-500",
                   "h-full"
                 )}
                 role="listitem"
@@ -180,13 +180,13 @@ export default function AboutPage() {
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.6, delay: index * 0.1, ease: [0.16, 1, 0.3, 1] }}
               >
-                <div className="w-14 h-14 rounded-xl bg-brand-brown/10 flex items-center justify-center text-brand-brown mb-5 group-hover:bg-brand-brown group-hover:text-brand-white transition-all duration-300">
+                <div className="w-14 h-14 rounded-xl bg-brand-orange/10 flex items-center justify-center text-brand-orange mb-5 group-hover:bg-brand-orange group-hover:text-brand-white transition-all duration-300">
                   {value.icon}
                 </div>
                 <h3 className="text-heading-md font-bold text-brand-white mb-3">{value.title}</h3>
                 <p className="text-body text-brand-white/70">{value.description}</p>
                 <motion.div
-                  className="absolute bottom-0 left-0 h-1 bg-gradient-to-r from-brand-brown to-brand-brown-light w-0 group-hover:w-full transition-all duration-500"
+                  className="absolute bottom-0 left-0 h-1 bg-gradient-to-r from-brand-orange to-brand-orange-light w-0 group-hover:w-full transition-all duration-500"
                   aria-hidden="true"
                 />
               </motion.article>
@@ -208,7 +208,7 @@ export default function AboutPage() {
           <div className="relative mt-16">
             {/* Timeline line */}
             <motion.div
-              className="absolute left-8 md:left-1/2 top-0 bottom-0 w-1 bg-gradient-to-b from-brand-brown to-brand-brown-light"
+              className="absolute left-8 md:left-1/2 top-0 bottom-0 w-1 bg-gradient-to-b from-brand-orange to-brand-orange-light"
               initial={{ scaleY: 0 }}
               whileInView={{ scaleY: 1 }}
               viewport={{ once: true }}
@@ -230,10 +230,10 @@ export default function AboutPage() {
                 >
                   {/* Year Badge */}
                   <motion.div
-                    className="relative flex-shrink-0 w-16 h-16 md:w-20 md:h-20 rounded-full bg-brand-navy flex items-center justify-center border-2 border-brand-brown z-10"
+                    className="relative flex-shrink-0 w-16 h-16 md:w-20 md:h-20 rounded-full bg-brand-dark flex items-center justify-center border-2 border-brand-orange z-10"
                     style={{ boxShadow: "0 0 0 4px var(--background)" }}
                   >
-                    <span className="text-heading-lg font-bold text-brand-brown">{milestone.year}</span>
+                    <span className="text-heading-lg font-bold text-brand-orange">{milestone.year}</span>
                   </motion.div>
 
                   {/* Content */}
@@ -254,14 +254,14 @@ export default function AboutPage() {
       </section>
 
       {/* Stats */}
-      <section className="py-20 md:py-28 lg:py-32 relative bg-brand-navy" aria-labelledby="stats-title">
+      <section className="py-20 md:py-28 lg:py-32 relative bg-brand-dark" aria-labelledby="stats-title">
         <div className="absolute inset-0 bg-[url('/images/noise.png')] opacity-[0.04]" aria-hidden="true" />
         <div className="container-custom section-padding relative">
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 md:gap-6">
             {stats.map((stat, index) => (
               <motion.div
                 key={stat.label}
-                className="text-center p-6 md:p-8 glass-strong rounded-2xl border border-brand-border/50 hover:border-brand-brown/30 transition-colors"
+                className="text-center p-6 md:p-8 glass-strong rounded-2xl border border-brand-border/50 hover:border-brand-orange/30 transition-colors"
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
@@ -271,7 +271,7 @@ export default function AboutPage() {
                   <span className="text-display-sm md:text-display-md font-bold text-brand-white tabular-nums">
                     {stat.value}
                   </span>
-                  {stat.suffix && <span className="text-brand-brown font-bold">{stat.suffix}</span>}
+                  {stat.suffix && <span className="text-brand-orange font-bold">{stat.suffix}</span>}
                 </div>
                 <p className="text-caption text-brand-white/60 uppercase tracking-wider">{stat.label}</p>
               </motion.div>
@@ -294,7 +294,7 @@ export default function AboutPage() {
             {featuredAgents.slice(0, 6).map((agent, index) => (
               <motion.article
                 key={agent.id}
-                className="group relative p-6 rounded-2xl glass-strong border border-brand-border hover:border-brand-brown/50 hover:shadow-elevation-2 transition-all duration-500 h-full"
+                className="group relative p-6 rounded-2xl glass-strong border border-brand-border hover:border-brand-orange/50 hover:shadow-elevation-2 transition-all duration-500 h-full"
                 role="listitem"
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -311,11 +311,11 @@ export default function AboutPage() {
                   />
                 </div>
                 <h3 className="text-heading-md font-bold text-foreground mb-1">{agent.name}</h3>
-                <p className="text-body-sm text-brand-brown font-medium mb-2">{agent.title}</p>
+                <p className="text-body-sm text-brand-orange font-medium mb-2">{agent.title}</p>
                 <p className="text-caption text-muted-foreground mb-4">{agent.yearsExperience}+ years experience</p>
                 <div className="flex items-center gap-4 text-body-sm text-muted-foreground">
                   <span className="flex items-center gap-1">
-                    <Star className="w-4 h-4 fill-current text-brand-brown" aria-hidden="true" />
+                    <Star className="w-4 h-4 fill-current text-brand-orange" aria-hidden="true" />
                     {agent.rating}
                   </span>
                   <span className="flex items-center gap-1">
@@ -349,7 +349,7 @@ export default function AboutPage() {
             priority
             sizes="100vw"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-brand-navy/95 via-brand-navy/90 to-brand-navy/95" aria-hidden="true" />
+          <div className="absolute inset-0 bg-gradient-to-r from-brand-dark/95 via-brand-dark/90 to-brand-dark/95" aria-hidden="true" />
           <div className="absolute inset-0 bg-[url('/images/noise.png')] opacity-[0.03]" aria-hidden="true" />
         </div>
 
@@ -362,7 +362,7 @@ export default function AboutPage() {
             className="text-center max-w-3xl mx-auto"
           >
             <h2 id="cta-title" className="text-display-sm md:text-display-md font-bold text-brand-white mb-6">
-              Ready to Experience<br /><span className="text-brand-brown">The Aureus Difference</span>?
+              Ready to Experience<br /><span className="text-brand-orange">The Aureus Difference</span>?
             </h2>
             <p className="text-body-lg text-brand-white/70 mb-8 max-w-2xl mx-auto leading-relaxed">
               Connect with our advisors to begin your journey. Whether buying, selling, or investing,

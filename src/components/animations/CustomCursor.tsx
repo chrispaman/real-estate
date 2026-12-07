@@ -99,7 +99,7 @@ export function CustomCursor() {
         style={{
           width: isClicking ? 30 : isHovering ? 60 : 40,
           height: isClicking ? 30 : isHovering ? 60 : 40,
-          borderColor: isHovering ? "var(--color-brand-brown-light)" : "var(--color-brand-brown)",
+          borderColor: isHovering ? "var(--color-brand-orange-light)" : "var(--color-brand-orange)",
           backgroundColor: isHovering ? "rgba(139, 111, 71, 0.1)" : "transparent",
         }}
         transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
@@ -157,7 +157,7 @@ export function MagneticButton({
     >
       <span className="relative z-10">{children}</span>
       <motion.div
-        className="absolute inset-0 bg-gradient-to-r from-brand-brown to-brand-brown-light opacity-0"
+        className="absolute inset-0 bg-gradient-to-r from-brand-orange to-brand-orange-light opacity-0"
         animate={{ opacity: position.x !== 0 || position.y !== 0 ? 0.1 : 0 }}
         transition={{ duration: 0.3 }}
       />

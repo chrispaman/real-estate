@@ -43,14 +43,14 @@ export function SectionHeading({
     >
       {subtitle && (
         <motion.div
-          className="flex items-center gap-2 text-caption font-semibold uppercase tracking-wider text-brand-brown"
+          className="flex items-center gap-2 text-caption font-semibold uppercase tracking-wider text-brand-orange"
           initial={{ opacity: 0, x: align === "left" ? -20 : align === "right" ? 20 : 0 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.5, delay: 0.1 }}
         >
           {subtitleIcon && <span aria-hidden="true">{subtitleIcon}</span>}
           <span>{subtitle}</span>
-          <span className="w-12 h-px bg-gradient-to-r from-brand-brown to-brand-brown-light" aria-hidden="true" />
+          <span className="w-12 h-px bg-gradient-to-r from-brand-orange to-brand-orange-light" aria-hidden="true" />
         </motion.div>
       )}
       <motion.h2
@@ -66,7 +66,7 @@ export function SectionHeading({
           </span>
         ))}
         <span className="relative inline-block">
-          <span className="absolute -bottom-2 left-0 right-0 h-1 bg-gradient-to-r from-brand-brown to-brand-brown-light" aria-hidden="true" />
+          <span className="absolute -bottom-2 left-0 right-0 h-1 bg-gradient-to-r from-brand-orange to-brand-orange-light" aria-hidden="true" />
         </span>
       </motion.h2>
       {description && (

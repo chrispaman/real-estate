@@ -36,17 +36,17 @@ export const Button = forwardRef<HTMLButtonElement | HTMLAnchorElement, ButtonPr
     ref
   ) => {
     const baseStyles =
-      "relative inline-flex items-center justify-center font-semibold uppercase tracking-wider transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brown focus-visible:ring-offset-2 focus-visible:ring-offset-background disabled:opacity-50 disabled:pointer-events-none";
+      "relative inline-flex items-center justify-center font-semibold uppercase tracking-wider transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2 focus-visible:ring-offset-background disabled:opacity-50 disabled:pointer-events-none";
 
     const variants = {
       primary:
-        "bg-brand-navy text-brand-white hover:bg-brand-navy-light hover:shadow-glare-lg overflow-hidden",
+        "bg-brand-dark text-brand-white hover:bg-brand-dark-light hover:shadow-glare-lg overflow-hidden",
       secondary:
-        "bg-transparent border border-brand-border text-foreground hover:bg-brand-navy hover:text-brand-white hover:border-transparent dark:hover:bg-brand-white dark:hover:text-brand-navy",
+        "bg-transparent border border-brand-border text-foreground hover:bg-brand-dark hover:text-brand-white hover:border-transparent dark:hover:bg-brand-white dark:hover:text-brand-dark",
       ghost:
         "bg-transparent text-foreground hover:bg-brand-border dark:hover:bg-brand-border-dark",
       outline:
-        "bg-transparent border border-brand-border text-foreground hover:border-brand-brown hover:text-brand-brown",
+        "bg-transparent border border-brand-border text-foreground hover:border-brand-orange hover:text-brand-orange",
     };
 
     const sizes = {

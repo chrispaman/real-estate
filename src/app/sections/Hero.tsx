@@ -45,7 +45,7 @@ export function Hero() {
             className="inline-flex items-center gap-3 px-6 py-3 rounded-full glass-strong mb-8"
           >
             <span className="relative flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-brand-brown animate-pulse" aria-hidden="true" />
+              <span className="w-2 h-2 rounded-full bg-brand-orange animate-pulse" aria-hidden="true" />
               <span className="text-caption font-semibold uppercase tracking-wider text-brand-white">Exclusive Listing</span>
             </span>
             <span className="w-px h-6 bg-brand-white/20" aria-hidden="true" />
@@ -68,7 +68,7 @@ export function Hero() {
               Extraordinary
             </span>
             <br />
-            <span className="reveal-text text-brand-brown" style={{ animationDelay: "200ms" as any }}>
+            <span className="reveal-text text-brand-orange" style={{ animationDelay: "200ms" as any }}>
               Living
             </span>
           </motion.h1>
@@ -142,7 +142,7 @@ export function Hero() {
                 <span className="text-display-sm md:text-display-md font-bold text-brand-white tabular-nums">
                   {stat.value}
                 </span>
-                {stat.suffix && <span className="text-brand-brown font-bold">{stat.suffix}</span>}
+                {stat.suffix && <span className="text-brand-orange font-bold">{stat.suffix}</span>}
               </div>
               <span className="text-caption text-brand-white/60 uppercase tracking-wider mt-1">{stat.label}</span>
             </motion.div>

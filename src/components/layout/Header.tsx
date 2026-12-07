@@ -48,7 +48,7 @@ export function Header() {
           >
             <span className="relative">
               <span className="relative z-10">Aureus</span>
-              <span className="absolute -bottom-1 left-0 right-0 h-1 bg-gradient-to-r from-brand-brown to-brand-brown-light" aria-hidden="true" />
+              <span className="absolute -bottom-1 left-0 right-0 h-1 bg-gradient-to-r from-brand-orange to-brand-orange-light" aria-hidden="true" />
             </span>
             <span className="text-body-sm text-muted-foreground font-normal hidden sm:block">Estate</span>
           </Link>
@@ -60,8 +60,8 @@ export function Header() {
                 href={item.href}
                 className={cn(
                   "relative text-body-sm font-medium transition-colors duration-300",
-                  "hover:text-brand-brown",
-                  "after:absolute after:bottom-[-4px] after:left-0 after:h-0.5 after:w-0 after:bg-brand-brown after:transition-all after:duration-300",
+                  "hover:text-brand-orange",
+                  "after:absolute after:bottom-[-4px] after:left-0 after:h-0.5 after:w-0 after:bg-brand-orange after:transition-all after:duration-300",
                   "hover:after:w-full"
                 )}
               >
@@ -136,7 +136,7 @@ export function Header() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 bg-brand-navy/98 backdrop-blur-xl z-40 md:hidden flex flex-col"
+            className="fixed inset-0 bg-brand-dark/98 backdrop-blur-xl z-40 md:hidden flex flex-col"
             role="dialog"
             aria-modal="true"
             aria-label="Mobile menu"
@@ -149,7 +149,7 @@ export function Header() {
               >
                 <span className="relative">
                   <span className="relative z-10">Aureus</span>
-                  <span className="absolute -bottom-1 left-0 right-0 h-1 bg-gradient-to-r from-brand-brown to-brand-brown-light" aria-hidden="true" />
+                  <span className="absolute -bottom-1 left-0 right-0 h-1 bg-gradient-to-r from-brand-orange to-brand-orange-light" aria-hidden="true" />
                 </span>
               </Link>
               <button
@@ -168,7 +168,7 @@ export function Header() {
                     <Link
                       href={item.href}
                       onClick={() => setIsMobileMenuOpen(false)}
-                      className="block text-heading-md font-medium text-brand-white/90 hover:text-brand-brown transition-colors"
+                      className="block text-heading-md font-medium text-brand-white/90 hover:text-brand-orange transition-colors"
                     >
                       {item.label}
                     </Link>

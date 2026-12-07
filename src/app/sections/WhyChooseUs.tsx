@@ -77,7 +77,7 @@ export function WhyChooseUs() {
               key={reason.title}
               className={cn(
                 "group relative p-7 rounded-2xl glass-strong border border-brand-border",
-                "hover:border-brand-brown/50 hover:shadow-elevation-2 transition-all duration-500",
+                "hover:border-brand-orange/50 hover:shadow-elevation-2 transition-all duration-500",
                 "h-full"
               )}
               role="listitem"
@@ -87,7 +87,7 @@ export function WhyChooseUs() {
               transition={{ duration: 0.6, delay: index * 0.08, ease: [0.16, 1, 0.3, 1] }}
             >
               <div className="relative z-10">
-                <div className="w-14 h-14 rounded-xl bg-brand-brown/10 flex items-center justify-center text-brand-brown mb-5 group-hover:bg-brand-brown group-hover:text-brand-white transition-all duration-300">
+                <div className="w-14 h-14 rounded-xl bg-brand-orange/10 flex items-center justify-center text-brand-orange mb-5 group-hover:bg-brand-orange group-hover:text-brand-white transition-all duration-300">
                   {reason.icon}
                 </div>
                 <h3 className="text-heading-sm font-bold text-foreground mb-3">{reason.title}</h3>
@@ -95,7 +95,7 @@ export function WhyChooseUs() {
               </div>
               {/* Hover accent line */}
               <motion.div
-                className="absolute bottom-0 left-0 h-1 bg-gradient-to-r from-brand-brown to-brand-brown-light w-0 group-hover:w-full transition-all duration-500"
+                className="absolute bottom-0 left-0 h-1 bg-gradient-to-r from-brand-orange to-brand-orange-light w-0 group-hover:w-full transition-all duration-500"
                 aria-hidden="true"
               />
             </motion.article>

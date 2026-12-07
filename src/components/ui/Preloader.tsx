@@ -56,7 +56,7 @@ export function Preloader({ className = "", onComplete }: PreloaderProps) {
   return (
     <motion.div
       className={cn(
-        "fixed inset-0 z-[10000] flex items-center justify-center bg-brand-navy",
+        "fixed inset-0 z-[10000] flex items-center justify-center bg-brand-dark",
         "transition-opacity duration-700 ease-[cubic-bezier(0.16,1,0.3,1)]",
         isComplete && "opacity-0 pointer-events-none",
         className
@@ -80,7 +80,7 @@ export function Preloader({ className = "", onComplete }: PreloaderProps) {
           <span className="relative z-10 text-display-sm font-bold tracking-tight">
             Aureus
           </span>
-          <span className="absolute -bottom-2 left-0 right-0 h-1 bg-gradient-to-r from-brand-brown to-brand-brown-light" aria-hidden="true" />
+          <span className="absolute -bottom-2 left-0 right-0 h-1 bg-gradient-to-r from-brand-orange to-brand-orange-light" aria-hidden="true" />
           <span className="text-body-sm text-brand-white/50 font-normal ml-2">Estate</span>
         </motion.div>
 
@@ -93,7 +93,7 @@ export function Preloader({ className = "", onComplete }: PreloaderProps) {
         >
           <div className="h-1 bg-brand-white/10 rounded-full overflow-hidden">
             <motion.div
-              className="h-full bg-gradient-to-r from-brand-brown to-brand-brown-light rounded-full"
+              className="h-full bg-gradient-to-r from-brand-orange to-brand-orange-light rounded-full"
               initial={{ width: 0 }}
               animate={{ width: `${progress}%` }}
               transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
@@ -106,7 +106,7 @@ export function Preloader({ className = "", onComplete }: PreloaderProps) {
           </div>
           <div className="flex justify-between mt-3 text-body-sm font-medium">
             <span>Loading experience</span>
-            <span className="text-brand-brown tabular-nums">{Math.round(progress)}%</span>
+            <span className="text-brand-orange tabular-nums">{Math.round(progress)}%</span>
           </div>
         </motion.div>
 
@@ -120,12 +120,12 @@ export function Preloader({ className = "", onComplete }: PreloaderProps) {
         >
           <div className="absolute inset-0 border-2 border-brand-white/10 rounded-full" />
           <motion.div
-            className="absolute inset-0 border-2 border-brand-brown rounded-full"
+            className="absolute inset-0 border-2 border-brand-orange rounded-full"
             animate={{ rotate: 360 }}
             transition={{ duration: 3, repeat: Infinity, ease: "linear" }}
           />
           <motion.div
-            className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-4 h-4 bg-brand-brown rounded-full"
+            className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-4 h-4 bg-brand-orange rounded-full"
             animate={{ rotate: 360 }}
             transition={{ duration: 3, repeat: Infinity, ease: "linear" }}
           />

@@ -123,7 +123,7 @@ export default function PropertiesPage() {
             alt=""
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-brand-navy/80 via-brand-navy/60 to-brand-navy/90" />
+          <div className="absolute inset-0 bg-gradient-to-b from-brand-dark/80 via-brand-dark/60 to-brand-dark/90" />
           <div className="absolute inset-0 bg-[url('/images/noise.png')] opacity-[0.04]" />
         </div>
         <div className="container-custom section-padding relative z-10 pt-32 pb-20">
@@ -133,7 +133,7 @@ export default function PropertiesPage() {
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
             className="text-center max-w-3xl mx-auto"
           >
-            <span className="inline-block px-4 py-1.5 rounded-full bg-brand-brown/20 text-brand-brown text-caption font-semibold uppercase tracking-wider mb-4">
+            <span className="inline-block px-4 py-1.5 rounded-full bg-brand-orange/20 text-brand-orange text-caption font-semibold uppercase tracking-wider mb-4">
               Explore Our Portfolio
             </span>
             <h1 id="properties-hero-title" className="text-display-sm md:text-display-md lg:text-display-lg font-bold text-brand-white mb-4">
@@ -184,7 +184,7 @@ export default function PropertiesPage() {
                           bathrooms: null,
                           minArea: null,
                           features: [],
-                        })} className="text-brand-brown hover:text-brand-brown-light">
+                        })} className="text-brand-orange hover:text-brand-orange-light">
                           <X className="w-4 h-4 mr-1" />
                           Clear filters
                         </Button>
@@ -200,7 +200,7 @@ export default function PropertiesPage() {
                       className={cn(
                         "p-2 rounded transition-all duration-200",
                         viewMode === "grid"
-                          ? "bg-brand-navy text-brand-white shadow-sm"
+                          ? "bg-brand-dark text-brand-white shadow-sm"
                           : "text-muted-foreground hover:text-foreground"
                       )}
                       aria-label="Grid view"
@@ -213,7 +213,7 @@ export default function PropertiesPage() {
                       className={cn(
                         "p-2 rounded transition-all duration-200",
                         viewMode === "list"
-                          ? "bg-brand-navy text-brand-white shadow-sm"
+                          ? "bg-brand-dark text-brand-white shadow-sm"
                           : "text-muted-foreground hover:text-foreground"
                       )}
                       aria-label="List view"
@@ -271,7 +271,7 @@ export default function PropertiesPage() {
                         <motion.article
                           key={property.id}
                           role="listitem"
-                          className="flex gap-6 p-4 rounded-2xl glass-strong border border-brand-border hover:border-brand-brown/50 transition-all"
+                          className="flex gap-6 p-4 rounded-2xl glass-strong border border-brand-border hover:border-brand-orange/50 transition-all"
                           initial={{ opacity: 0, x: -20 }}
                           animate={{ opacity: 1, x: 0 }}
                           transition={{ duration: 0.4, delay: index * 0.05 }}
@@ -284,7 +284,7 @@ export default function PropertiesPage() {
                               loading="lazy"
                             />
                             <div className="absolute top-3 left-3 right-3 flex justify-between">
-                              <span className="px-2 py-1 rounded-full text-caption font-semibold bg-brand-navy/90 text-brand-white">
+                              <span className="px-2 py-1 rounded-full text-caption font-semibold bg-brand-dark/90 text-brand-white">
                                 {property.propertyType}
                               </span>
                             </div>

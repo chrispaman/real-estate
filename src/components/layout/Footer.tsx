@@ -50,7 +50,7 @@ export function Footer() {
   }, []);
 
   return (
-    <footer className="relative bg-brand-navy text-brand-white overflow-hidden" aria-labelledby="footer-heading">
+    <footer className="relative bg-brand-dark text-brand-white overflow-hidden" aria-labelledby="footer-heading">
       <h2 id="footer-heading" className="sr-only">
         Footer
       </h2>
@@ -69,7 +69,7 @@ export function Footer() {
             <Link href="/" className="inline-block mb-6" aria-label="Aureus Estate Home">
               <span className="relative text-heading-xl font-bold">
                 <span className="relative z-10">Aureus</span>
-                <span className="absolute -bottom-1 left-0 right-0 h-1 bg-gradient-to-r from-brand-brown to-brand-brown-light" aria-hidden="true" />
+                <span className="absolute -bottom-1 left-0 right-0 h-1 bg-gradient-to-r from-brand-orange to-brand-orange-light" aria-hidden="true" />
               </span>
               <span className="text-body text-muted-foreground font-normal ml-2 hidden sm:inline">Estate</span>
             </Link>
@@ -81,7 +81,7 @@ export function Footer() {
                 <a
                   key={social.label}
                   href={social.href}
-                  className="text-brand-white/50 hover:text-brand-brown transition-colors duration-300"
+                  className="text-brand-white/50 hover:text-brand-orange transition-colors duration-300"
                   aria-label={social.label}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -109,7 +109,7 @@ export function Footer() {
                   <li key={link.href}>
                     <Link
                       href={link.href}
-                      className="text-body-sm text-brand-white/60 hover:text-brand-brown transition-colors duration-300"
+                      className="text-body-sm text-brand-white/60 hover:text-brand-orange transition-colors duration-300"
                     >
                       {link.label}
                     </Link>
@@ -129,9 +129,9 @@ export function Footer() {
             <address className="not-italic space-y-4 text-body-sm text-brand-white/60">
               {footerLinks.contact.map((item) => (
                 <div key={item.label} className="flex items-center gap-3">
-                  {item.label === "Address" && <MapPin className="w-5 h-5 text-brand-brown flex-shrink-0 mt-0.5" aria-hidden="true" />}
-                  {item.label === "Phone" && <Phone className="w-5 h-5 text-brand-brown flex-shrink-0" aria-hidden="true" />}
-                  {item.label === "Email" && <Mail className="w-5 h-5 text-brand-brown flex-shrink-0" aria-hidden="true" />}
+                  {item.label === "Address" && <MapPin className="w-5 h-5 text-brand-orange flex-shrink-0 mt-0.5" aria-hidden="true" />}
+                  {item.label === "Phone" && <Phone className="w-5 h-5 text-brand-orange flex-shrink-0" aria-hidden="true" />}
+                  {item.label === "Email" && <Mail className="w-5 h-5 text-brand-orange flex-shrink-0" aria-hidden="true" />}
                   <span>{item.value}</span>
                 </div>
               ))}
@@ -151,10 +151,10 @@ export function Footer() {
               © {currentYear} Aureus Estate. All rights reserved.
             </p>
             <div className="flex items-center gap-6 text-body-sm text-brand-white/40">
-              <Link href="/terms" className="hover:text-brand-brown transition-colors">Terms of Service</Link>
-              <Link href="/privacy" className="hover:text-brand-brown transition-colors">Privacy Policy</Link>
-              <Link href="/cookies" className="hover:text-brand-brown transition-colors">Cookie Policy</Link>
-              <Link href="/accessibility" className="hover:text-brand-brown transition-colors">Accessibility</Link>
+              <Link href="/terms" className="hover:text-brand-orange transition-colors">Terms of Service</Link>
+              <Link href="/privacy" className="hover:text-brand-orange transition-colors">Privacy Policy</Link>
+              <Link href="/cookies" className="hover:text-brand-orange transition-colors">Cookie Policy</Link>
+              <Link href="/accessibility" className="hover:text-brand-orange transition-colors">Accessibility</Link>
             </div>
           </div>
         </motion.div>

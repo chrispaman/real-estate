@@ -58,7 +58,7 @@ export function PropertyCarousel({
             transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
           >
             {subtitle && (
-              <span className="inline-block px-4 py-1.5 rounded-full bg-brand-brown/10 text-brand-brown text-caption font-semibold uppercase tracking-wider mb-4">
+              <span className="inline-block px-4 py-1.5 rounded-full bg-brand-orange/10 text-brand-orange text-caption font-semibold uppercase tracking-wider mb-4">
                 {subtitle}
               </span>
             )}
@@ -106,8 +106,8 @@ export function PropertyCarousel({
                 className={cn(
                   "absolute left-0 top-1/2 -translate-y-1/2 -ml-4 md:-ml-12",
                   "glass-strong p-3 rounded-full",
-                  "hover:bg-brand-brown/10 transition-all duration-300",
-                  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brown",
+                  "hover:bg-brand-orange/10 transition-all duration-300",
+                  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange",
                   "hidden sm:flex"
                 )}
                 aria-label="Previous property"
@@ -121,8 +121,8 @@ export function PropertyCarousel({
                 className={cn(
                   "absolute right-0 top-1/2 -translate-y-1/2 -mr-4 md:-mr-12",
                   "glass-strong p-3 rounded-full",
-                  "hover:bg-brand-brown/10 transition-all duration-300",
-                  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brown",
+                  "hover:bg-brand-orange/10 transition-all duration-300",
+                  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange",
                   "hidden sm:flex"
                 )}
                 aria-label="Next property"
@@ -134,7 +134,7 @@ export function PropertyCarousel({
               <div className="flex justify-center gap-2 mt-8 sm:hidden">
                 <button
                   onClick={goToPrev}
-                  className="glass-strong p-2 rounded-full hover:bg-brand-brown/10 transition-colors"
+                  className="glass-strong p-2 rounded-full hover:bg-brand-orange/10 transition-colors"
                   aria-label="Previous"
                 >
                   <ChevronLeft className="w-5 h-5" />
@@ -147,8 +147,8 @@ export function PropertyCarousel({
                       className={cn(
                         "w-2 h-2 rounded-full transition-all duration-300",
                         i === currentIndex
-                          ? "bg-brand-brown w-6"
-                          : "bg-brand-border hover:bg-brand-brown/50"
+                          ? "bg-brand-orange w-6"
+                          : "bg-brand-border hover:bg-brand-orange/50"
                       )}
                       aria-label={`Go to slide ${i + 1}`}
                       aria-current={i === currentIndex ? "true" : "false"}
@@ -157,7 +157,7 @@ export function PropertyCarousel({
                 </div>
                 <button
                   onClick={goToNext}
-                  className="glass-strong p-2 rounded-full hover:bg-brand-brown/10 transition-colors"
+                  className="glass-strong p-2 rounded-full hover:bg-brand-orange/10 transition-colors"
                   aria-label="Next"
                 >
                   <ChevronRight className="w-5 h-5" />

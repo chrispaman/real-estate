@@ -64,7 +64,7 @@ export function AboutIntro() {
                 whileHover={{ y: -4, boxShadow: "0 20px 40px rgba(139, 111, 71, 0.2)", transition: { duration: 0.3 } }}
               >
                 <div className="flex items-center gap-3 mb-3">
-                  <div className="w-10 h-10 rounded-xl bg-brand-brown/10 flex items-center justify-center text-brand-brown">
+                  <div className="w-10 h-10 rounded-xl bg-brand-orange/10 flex items-center justify-center text-brand-orange">
                     <ArrowRight className="w-5 h-5" />
                   </div>
                   <div>
@@ -85,7 +85,7 @@ export function AboutIntro() {
               transition={{ duration: 0.6, delay: 1 }}
             >
               <p className="text-display-sm font-bold text-foreground text-center">$12.4B+</p>
-              <p className="text-caption text-brand-brown text-center uppercase tracking-wider">Total Sales Volume</p>
+              <p className="text-caption text-brand-orange text-center uppercase tracking-wider">Total Sales Volume</p>
             </motion.div>
           </motion.div>
 
@@ -114,7 +114,7 @@ export function AboutIntro() {
                 <motion.div
                   key={feature.title}
                   className={cn(
-                    "flex gap-4 p-5 rounded-2xl glass hover:bg-brand-brown/5 transition-all duration-300",
+                    "flex gap-4 p-5 rounded-2xl glass hover:bg-brand-orange/5 transition-all duration-300",
                     "group cursor-pointer"
                   )}
                   role="listitem"
@@ -123,7 +123,7 @@ export function AboutIntro() {
                   viewport={{ once: true, margin: "-50px" }}
                   transition={{ duration: 0.5, delay: 0.4 + index * 0.1 }}
                 >
-                  <div className="flex-shrink-0 w-12 h-12 rounded-xl bg-brand-brown/10 flex items-center justify-center text-brand-brown group-hover:bg-brand-brown group-hover:text-brand-white transition-all duration-300">
+                  <div className="flex-shrink-0 w-12 h-12 rounded-xl bg-brand-orange/10 flex items-center justify-center text-brand-orange group-hover:bg-brand-orange group-hover:text-brand-white transition-all duration-300">
                     {feature.icon}
                   </div>
                   <div>

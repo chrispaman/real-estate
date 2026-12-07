@@ -125,7 +125,7 @@ export function PropertyDetailClient({ property }: PropertyDetailClientProps) {
           alt={property.title}
           className="absolute inset-0 -z-10 w-full h-full"
         />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-t from-brand-navy/95 via-brand-navy/40 to-transparent" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-t from-brand-dark/95 via-brand-dark/40 to-transparent" />
         <div className="absolute inset-0 -z-10 bg-[url('/images/noise.png')] opacity-[0.03]" />
 
         <div className="container-custom section-padding pb-20 relative z-10 w-full">
@@ -140,11 +140,11 @@ export function PropertyDetailClient({ property }: PropertyDetailClientProps) {
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-strong text-caption font-semibold uppercase tracking-wider">
                 {property.type === "sale" ? "For Sale" : "For Rent"}
               </span>
-              <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-strong text-caption font-semibold uppercase tracking-wider bg-brand-brown/20 text-brand-brown">
+              <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-strong text-caption font-semibold uppercase tracking-wider bg-brand-orange/20 text-brand-orange">
                 {property.propertyType.charAt(0).toUpperCase() + property.propertyType.slice(1)}
               </span>
               {property.status === "featured" && (
-                <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-strong text-caption font-semibold uppercase tracking-wider bg-brand-brown/20 text-brand-brown">
+                <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-strong text-caption font-semibold uppercase tracking-wider bg-brand-orange/20 text-brand-orange">
                   Featured
                 </span>
               )}
@@ -190,7 +190,7 @@ export function PropertyDetailClient({ property }: PropertyDetailClientProps) {
             {/* Key Specs */}
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 pt-6 border-t border-brand-white/10">
               <div className="flex items-center gap-3 p-4 glass-strong rounded-xl">
-                <div className="w-12 h-12 rounded-xl bg-brand-brown/20 flex items-center justify-center text-brand-brown">
+                <div className="w-12 h-12 rounded-xl bg-brand-orange/20 flex items-center justify-center text-brand-orange">
                   <Bed className="w-6 h-6" aria-hidden="true" />
                 </div>
                 <div>
@@ -199,7 +199,7 @@ export function PropertyDetailClient({ property }: PropertyDetailClientProps) {
                 </div>
               </div>
               <div className="flex items-center gap-3 p-4 glass-strong rounded-xl">
-                <div className="w-12 h-12 rounded-xl bg-brand-brown/20 flex items-center justify-center text-brand-brown">
+                <div className="w-12 h-12 rounded-xl bg-brand-orange/20 flex items-center justify-center text-brand-orange">
                   <Bath className="w-6 h-6" aria-hidden="true" />
                 </div>
                 <div>
@@ -208,7 +208,7 @@ export function PropertyDetailClient({ property }: PropertyDetailClientProps) {
                 </div>
               </div>
               <div className="flex items-center gap-3 p-4 glass-strong rounded-xl">
-                <div className="w-12 h-12 rounded-xl bg-brand-brown/20 flex items-center justify-center text-brand-brown">
+                <div className="w-12 h-12 rounded-xl bg-brand-orange/20 flex items-center justify-center text-brand-orange">
                   <Square className="w-6 h-6" aria-hidden="true" />
                 </div>
                 <div>
@@ -217,7 +217,7 @@ export function PropertyDetailClient({ property }: PropertyDetailClientProps) {
                 </div>
               </div>
               <div className="flex items-center gap-3 p-4 glass-strong rounded-xl">
-                <div className="w-12 h-12 rounded-xl bg-brand-brown/20 flex items-center justify-center text-brand-brown">
+                <div className="w-12 h-12 rounded-xl bg-brand-orange/20 flex items-center justify-center text-brand-orange">
                   <Car className="w-6 h-6" aria-hidden="true" />
                 </div>
                 <div>
@@ -236,7 +236,7 @@ export function PropertyDetailClient({ property }: PropertyDetailClientProps) {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
-              className="fixed inset-0 z-[10000] bg-brand-navy"
+              className="fixed inset-0 z-[10000] bg-brand-dark"
               onClick={closeLightbox}
               role="dialog"
               aria-modal="true"
@@ -244,7 +244,7 @@ export function PropertyDetailClient({ property }: PropertyDetailClientProps) {
             >
               <button
                 onClick={(e) => { e.stopPropagation(); closeLightbox(); }}
-                className="absolute top-6 right-6 z-10 glass-strong p-3 rounded-full hover:bg-brand-brown/10 transition-all"
+                className="absolute top-6 right-6 z-10 glass-strong p-3 rounded-full hover:bg-brand-orange/10 transition-all"
                 aria-label="Close gallery"
               >
                 <X className="w-6 h-6 text-brand-white" />
@@ -252,7 +252,7 @@ export function PropertyDetailClient({ property }: PropertyDetailClientProps) {
 
               <button
                 onClick={(e) => { e.stopPropagation(); goToPrev(); }}
-                className="absolute left-6 top-1/2 -translate-y-1/2 z-10 glass-strong p-4 rounded-full hover:bg-brand-brown/10 transition-all hidden md:flex"
+                className="absolute left-6 top-1/2 -translate-y-1/2 z-10 glass-strong p-4 rounded-full hover:bg-brand-orange/10 transition-all hidden md:flex"
                 aria-label="Previous image"
               >
                 <ChevronLeft className="w-8 h-8 text-brand-white" />
@@ -260,7 +260,7 @@ export function PropertyDetailClient({ property }: PropertyDetailClientProps) {
 
               <button
                 onClick={(e) => { e.stopPropagation(); goToNext(); }}
-                className="absolute right-6 top-1/2 -translate-y-1/2 z-10 glass-strong p-4 rounded-full hover:bg-brand-brown/10 transition-all hidden md:flex"
+                className="absolute right-6 top-1/2 -translate-y-1/2 z-10 glass-strong p-4 rounded-full hover:bg-brand-orange/10 transition-all hidden md:flex"
                 aria-label="Next image"
               >
                 <ChevronRight className="w-8 h-8 text-brand-white" />
@@ -295,8 +295,8 @@ export function PropertyDetailClient({ property }: PropertyDetailClientProps) {
                     className={cn(
                       "relative w-16 h-16 rounded-lg overflow-hidden border-2 transition-all",
                       index === lightboxIndex
-                        ? "border-brand-brown"
-                        : "border-transparent hover:border-brand-brown/50 opacity-60 hover:opacity-100"
+                        ? "border-brand-orange"
+                        : "border-transparent hover:border-brand-orange/50 opacity-60 hover:opacity-100"
                     )}
                     role="tab"
                     aria-selected={index === lightboxIndex}
@@ -359,9 +359,9 @@ export function PropertyDetailClient({ property }: PropertyDetailClientProps) {
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true, margin: "-50px" }}
                         transition={{ duration: 0.5, delay: 0.1 + index * 0.08 }}
-                        className="flex items-start gap-4 p-5 rounded-2xl glass-strong border border-brand-border hover:border-brand-brown/50 transition-all"
+                        className="flex items-start gap-4 p-5 rounded-2xl glass-strong border border-brand-border hover:border-brand-orange/50 transition-all"
                       >
-                        <div className="flex-shrink-0 w-10 h-10 rounded-xl bg-brand-brown/10 flex items-center justify-center text-brand-brown">
+                        <div className="flex-shrink-0 w-10 h-10 rounded-xl bg-brand-orange/10 flex items-center justify-center text-brand-orange">
                           <Check className="w-5 h-5" aria-hidden="true" />
                         </div>
                         <p className="text-body text-foreground">{highlight}</p>
@@ -392,7 +392,7 @@ export function PropertyDetailClient({ property }: PropertyDetailClientProps) {
                       className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-strong border border-brand-border text-body-sm text-foreground"
                       role="listitem"
                     >
-                      <Check className="w-4 h-4 text-brand-brown flex-shrink-0" aria-hidden="true" />
+                      <Check className="w-4 h-4 text-brand-orange flex-shrink-0" aria-hidden="true" />
                       {feature}
                     </motion.span>
                   ))}
@@ -417,10 +417,10 @@ export function PropertyDetailClient({ property }: PropertyDetailClientProps) {
                       whileInView={{ opacity: 1, y: 0 }}
                       viewport={{ once: true, margin: "-50px" }}
                       transition={{ duration: 0.4, delay: index * 0.03 }}
-                      className="flex items-center gap-3 p-4 rounded-xl glass-strong border border-brand-border hover:border-brand-brown/50 transition-all"
+                      className="flex items-center gap-3 p-4 rounded-xl glass-strong border border-brand-border hover:border-brand-orange/50 transition-all"
                       role="listitem"
                     >
-                      <div className="w-10 h-10 rounded-xl bg-brand-brown/10 flex items-center justify-center text-brand-brown flex-shrink-0">
+                      <div className="w-10 h-10 rounded-xl bg-brand-orange/10 flex items-center justify-center text-brand-orange flex-shrink-0">
                         <Check className="w-5 h-5" aria-hidden="true" />
                       </div>
                       <span className="text-body-sm text-foreground">{amenity}</span>
@@ -462,7 +462,7 @@ export function PropertyDetailClient({ property }: PropertyDetailClientProps) {
                       transition={{ duration: 0.4, delay: index * 0.03 }}
                       className="flex items-center gap-4 p-4 rounded-xl glass-strong border border-brand-border"
                     >
-                      <div className="w-10 h-10 rounded-xl bg-brand-brown/10 flex items-center justify-center text-brand-brown flex-shrink-0">
+                      <div className="w-10 h-10 rounded-xl bg-brand-orange/10 flex items-center justify-center text-brand-orange flex-shrink-0">
                         {spec.icon}
                       </div>
                       <div>
@@ -485,9 +485,9 @@ export function PropertyDetailClient({ property }: PropertyDetailClientProps) {
               >
                 <h2 id="map-title" className="text-heading-xl font-bold text-foreground mb-6">Location</h2>
                 <div className="relative aspect-[16/9] rounded-2xl overflow-hidden glass-strong border border-brand-border">
-                  <div className="absolute inset-0 flex items-center justify-center bg-brand-navy/50">
+                  <div className="absolute inset-0 flex items-center justify-center bg-brand-dark/50">
                     <div className="text-center p-8">
-                      <Map className="w-16 h-16 text-brand-brown/50 mx-auto mb-4" aria-hidden="true" />
+                      <Map className="w-16 h-16 text-brand-orange/50 mx-auto mb-4" aria-hidden="true" />
                       <p className="text-heading-md font-bold text-foreground mb-2">Interactive Map</p>
                       <p className="text-body text-muted-foreground mb-6">
                         {property.location.address}, {property.location.city}{property.location.state && `, ${property.location.state}`}
@@ -667,7 +667,7 @@ export function PropertyDetailClient({ property }: PropertyDetailClientProps) {
             >
               <h3 className="text-heading-lg font-bold text-foreground mb-6">Listing Agent</h3>
               <div className="flex items-start gap-4">
-                <div className="relative w-20 h-20 rounded-full overflow-hidden ring-2 ring-brand-brown/20 flex-shrink-0">
+                <div className="relative w-20 h-20 rounded-full overflow-hidden ring-2 ring-brand-orange/20 flex-shrink-0">
                   <Image
                     src={property.agent.image}
                     alt={property.agent.name}
@@ -678,19 +678,19 @@ export function PropertyDetailClient({ property }: PropertyDetailClientProps) {
                 </div>
                 <div className="flex-1 min-w-0">
                   <p className="text-heading-md font-bold text-foreground truncate">{property.agent.name}</p>
-                  <p className="text-body-sm text-brand-brown font-medium">{property.agent.title}</p>
+                  <p className="text-body-sm text-brand-orange font-medium">{property.agent.title}</p>
                   <p className="text-caption text-muted-foreground mt-1">Licensed Real Estate Agent</p>
                 </div>
               </div>
               <div className="mt-6 space-y-3">
-                <a href={`tel:${property.agent.phone}`} className="flex items-center gap-3 text-body text-foreground hover:text-brand-brown transition-colors group">
-                  <div className="w-10 h-10 rounded-xl bg-brand-brown/10 flex items-center justify-center text-brand-brown group-hover:bg-brand-brown group-hover:text-brand-white transition-all">
+                <a href={`tel:${property.agent.phone}`} className="flex items-center gap-3 text-body text-foreground hover:text-brand-orange transition-colors group">
+                  <div className="w-10 h-10 rounded-xl bg-brand-orange/10 flex items-center justify-center text-brand-orange group-hover:bg-brand-orange group-hover:text-brand-white transition-all">
                     <Phone className="w-5 h-5" aria-hidden="true" />
                   </div>
                   <span>{property.agent.phone}</span>
                 </a>
-                <a href={`mailto:${property.agent.email}`} className="flex items-center gap-3 text-body text-foreground hover:text-brand-brown transition-colors group">
-                  <div className="w-10 h-10 rounded-xl bg-brand-brown/10 flex items-center justify-center text-brand-brown group-hover:bg-brand-brown group-hover:text-brand-white transition-all">
+                <a href={`mailto:${property.agent.email}`} className="flex items-center gap-3 text-body text-foreground hover:text-brand-orange transition-colors group">
+                  <div className="w-10 h-10 rounded-xl bg-brand-orange/10 flex items-center justify-center text-brand-orange group-hover:bg-brand-orange group-hover:text-brand-white transition-all">
                     <Mail className="w-5 h-5" aria-hidden="true" />
                   </div>
                   <span>{property.agent.email}</span>
@@ -717,15 +717,15 @@ export function PropertyDetailClient({ property }: PropertyDetailClientProps) {
                     Back to Properties
                   </a>
                 </Button>
-                <button className="w-full flex items-center justify-center gap-3 px-6 py-4 rounded-xl glass-strong border border-brand-border text-body font-medium text-foreground hover:bg-brand-brown/5 hover:border-brand-brown/50 transition-all">
+                <button className="w-full flex items-center justify-center gap-3 px-6 py-4 rounded-xl glass-strong border border-brand-border text-body font-medium text-foreground hover:bg-brand-orange/5 hover:border-brand-orange/50 transition-all">
                   <Share2 className="w-5 h-5" aria-hidden="true" />
                   Share Property
                 </button>
-                <button className="w-full flex items-center justify-center gap-3 px-6 py-4 rounded-xl glass-strong border border-brand-border text-body font-medium text-foreground hover:bg-brand-brown/5 hover:border-brand-brown/50 transition-all">
+                <button className="w-full flex items-center justify-center gap-3 px-6 py-4 rounded-xl glass-strong border border-brand-border text-body font-medium text-foreground hover:bg-brand-orange/5 hover:border-brand-orange/50 transition-all">
                   <Heart className="w-5 h-5" aria-hidden="true" />
                   Save to Favorites
                 </button>
-                <button className="w-full flex items-center justify-center gap-3 px-6 py-4 rounded-xl glass-strong border border-brand-border text-body font-medium text-foreground hover:bg-brand-brown/5 hover:border-brand-brown/50 transition-all">
+                <button className="w-full flex items-center justify-center gap-3 px-6 py-4 rounded-xl glass-strong border border-brand-border text-body font-medium text-foreground hover:bg-brand-orange/5 hover:border-brand-orange/50 transition-all">
                   <Map className="w-5 h-5" aria-hidden="true" />
                   View Neighborhood
                 </button>

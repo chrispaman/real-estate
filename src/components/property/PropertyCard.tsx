@@ -20,7 +20,7 @@ export function PropertyCard({ property, variant = "default", priority = false }
   return (
     <motion.article
       className={cn(
-        "group relative rounded-2xl overflow-hidden bg-white dark:bg-brand-navy-light",
+        "group relative rounded-2xl overflow-hidden bg-white dark:bg-brand-dark-light",
         "transition-all duration-500 hover:shadow-elevation-3 hover:-translate-y-1",
         isFeatured ? "md:col-span-2 md:row-span-2" : ""
       )}
@@ -31,7 +31,7 @@ export function PropertyCard({ property, variant = "default", priority = false }
     >
       <Link
         href={`/properties/${property.slug}`}
-        className="block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-brown focus-visible:ring-offset-2"
+        className="block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2"
         aria-label={`View details for ${property.title}`}
       >
         <div className="relative aspect-[4/3] md:aspect-[16/10] overflow-hidden">
@@ -47,7 +47,7 @@ export function PropertyCard({ property, variant = "default", priority = false }
             priority={priority}
           />
 
-          <div className="absolute inset-0 bg-gradient-to-t from-brand-navy/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" aria-hidden="true" />
+          <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" aria-hidden="true" />
 
           <div className="absolute top-4 left-4 right-4 flex justify-between">
             <Badge variant="premium" size="sm" className="opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300">
@@ -69,7 +69,7 @@ export function PropertyCard({ property, variant = "default", priority = false }
                 </span>
               </div>
               <button
-                className="glass-strong p-2 rounded-lg hover:bg-brand-brown/10 transition-colors"
+                className="glass-strong p-2 rounded-lg hover:bg-brand-orange/10 transition-colors"
                 aria-label="Add to favorites"
                 onClick={(e) => e.preventDefault()}
               >
@@ -90,7 +90,7 @@ export function PropertyCard({ property, variant = "default", priority = false }
             </span>
           </div>
 
-          <h3 className="text-heading-md font-bold text-foreground mb-2 group-hover:text-brand-brown transition-colors line-clamp-1">
+          <h3 className="text-heading-md font-bold text-foreground mb-2 group-hover:text-brand-orange transition-colors line-clamp-1">
             {property.title}
           </h3>
 
